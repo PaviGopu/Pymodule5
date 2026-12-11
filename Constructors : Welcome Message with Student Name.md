@@ -11,9 +11,23 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+name = input("Enter your name: ")
 
-Add code here
+class Student:
 
+    def __init__(self,name):
+    
+        self.name = name
+
+    def show(self):
+    
+        print(f"Welcome, {self.name}!")
+
+s = Student(name)
+
+s.show()
 ## Output
+<img width="808" height="227" alt="Screenshot 2026-12-11 141312" src="https://github.com/user-attachments/assets/f22fb009-8de4-4b57-813d-b68613239b62" />
 
 ## Result
+Thus the python program to print welcome message using class is successfully done.
